@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Алаас Digital</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+        <div class="header-left">
+            <h1>Цифровой двойник села Чумпу-Кытыл</h1>
+            <p>Наведи на любой объект → информация | GeoJSON + Leaflet</p>
+        </div>
+        <div class="header-buttons">
+            <a href="/Новая папка/index.html" class="btn-3d">🗺️ 3Д карта</a>
+        </div>
+    </div>
+    <div class="map-container">
+        <div id="map"></div>
+        <div class="info-panel">
+            Наведи курсор на объект → подсказка с данными
+            <span>hover effect</span>
+        </div>
+        <div id="loader" class="loader">Загрузка данных...</div>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script1.js"></script>
+    <script>
+        document.getElementById('togglePolesBtn')?.addEventListener('click', () => togglePolesLayer());
+        document.getElementById('togglePipeBtn')?.addEventListener('click', () => togglePipeLayer());
+        document.getElementById('toggleGasBtn')?.addEventListener('click', () => toggleGasLayer());
+    </script>
+</body>
+
+<footer class="footer">
+  <p>Создано в рамках хакатона GISIT26 | команда SAAAN | <a href="mailto:Andoup75@gmail.com">Andoup75@gmail.com</a></p>
+</footer>
+</html>
